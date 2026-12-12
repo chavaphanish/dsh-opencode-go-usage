@@ -22,7 +22,9 @@
           "version": "1.0.0",
           "publishTimestamp": 1797090785,
           "source": {
-            "type": "npm"
+            "type": "git",
+            "url": "https://github.com/chavaphanish/dsh-opencode-go-usage",
+            "commit": "a1ebcf21ecd65a7bbd694b21bcc3186687f46b38"
           },
           "engines": {
             "dsh": "^0.3.0-rc.1"

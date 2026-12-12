@@ -32,17 +32,6 @@ the Harness — no separate dashboard to open.
 
 ## Install
 
-### From npm
-
-**Plugins → Add plugin** and paste the spec, optionally pinned:
-
-```
-@chavaphanish/dsh-opencode-go-usage
-@chavaphanish/dsh-opencode-go-usage@1.0.0
-```
-
-Or ask the agent to run `plugin_manager` with `install_bundle` and the same spec.
-
 ### From the plugin index (Discover)
 
 **Plugins → Discover → Add index source** and paste:
@@ -52,8 +41,20 @@ https://github.com/chavaphanish/dsh-opencode-go-usage
 ```
 
 The repository root holds an [`index.json`](index.json) in plugin-market format 1,
-so Discover reads this repository directly. The entry installs the exact npm
-version listed there.
+so Discover reads this repository directly. Its 1.0.0 entry installs the commit
+pinned there; later releases add newer versions to the same file.
+
+### From a Git spec or npm
+
+**Plugins → Add plugin** and paste either:
+
+```
+git+https://github.com/chavaphanish/dsh-opencode-go-usage.git#a1ebcf21ecd65a7bbd694b21bcc3186687f46b38
+@chavaphanish/dsh-opencode-go-usage@1.0.0
+```
+
+The Git spec works today. The npm spec works once the package is published from
+this directory (`npm publish`; `publishConfig` already declares public access).
 
 ### From a checkout (development)
 
@@ -140,7 +141,9 @@ The package has no dependencies and no build step. Before releasing, check that
 the package name, the `name` in `cordis.patch.yml`, and the
 `window.__ModuleLoader__.load({ id })` in `client.js` all match — a mismatch
 loads the Host half but silently drops the Client half. Bump `version`, publish,
-then add the version and its Unix-seconds publish time to `index.json`.
+then add the version and its Unix-seconds publish time to `index.json` — pin the
+release commit for a Git source, or switch the source to `{"type":"npm"}` once
+the package is on the registry.
 
 ## License
 
