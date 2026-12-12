@@ -1,0 +1,9 @@
+# Serves the OpenCode Go usage snapshot to the Client panel and renders the
+# reading in the composer dock. The API key stays on this Host.
+- insert:
+    - id: opencode-go-usage
+      name: '@chavaphanish/dsh-opencode-go-usage'
+      config:
+        tokenEnv: OPENCODE_GO_API_KEY
+        refreshMs: 60000
+        range: 7d

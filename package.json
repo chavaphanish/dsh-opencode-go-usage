@@ -1,0 +1,58 @@
+{
+  "name": "@chavaphanish/dsh-opencode-go-usage",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shows OpenCode Go allowance and spend for the connected API key under the message composer.",
+  "license": "MIT",
+  "author": "chavaphanish",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chavaphanish/dsh-opencode-go-usage.git"
+  },
+  "homepage": "https://github.com/chavaphanish/dsh-opencode-go-usage",
+  "bugs": {
+    "url": "https://github.com/chavaphanish/dsh-opencode-go-usage/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "opencode",
+    "opencode-go",
+    "usage",
+    "cost"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

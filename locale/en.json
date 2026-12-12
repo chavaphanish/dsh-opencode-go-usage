@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenCode Go usage",
+    "description": "Shows OpenCode Go usage in the message composer. A pill under the composer reports the allowance window closest to its limit and the API key's billed spend for the last 7 days, for the key connected as the opencode-go provider; clicking it opens a dialog with the 5-hour, weekly, and monthly meters, each limit's reset time, and spend details (today in UTC, total, requests, tokens, a daily chart, and the top models). Close it with Escape, the × button, or by clicking outside. Reads opencode.ai with the stored OPENCODE_GO_API_KEY from the Host, caches each read for a minute, and never sends the key to the page; spend stays hidden until the key has the Usage › Read permission. Turn the plugin off to stop all requests to opencode.ai.",
+    "detail": "docs/DETAIL.md"
+  }
+}
