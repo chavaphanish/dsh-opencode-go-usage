@@ -32,6 +32,15 @@ the Harness — no separate dashboard to open.
 
 ## Install
 
+### From the command line
+
+```bash
+dsh plugin --profile web add github:chavaphanish/dsh-opencode-go-usage
+```
+
+This installs the repository's current default branch. The paths below pin a
+specific release instead.
+
 ### From the plugin index (Discover)
 
 **Plugins → Discover → Add index source** and paste:
@@ -144,6 +153,10 @@ loads the Host half but silently drops the Client half. Bump `version`, publish,
 then add the version and its Unix-seconds publish time to `index.json` — pin the
 release commit for a Git source, or switch the source to `{"type":"npm"}` once
 the package is on the registry.
+
+## Listing
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
 
 ## License
 
